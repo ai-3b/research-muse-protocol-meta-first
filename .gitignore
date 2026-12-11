@@ -1,0 +1,8 @@
+config.json
+accounts.db
+accounts.xlsx
+proxies.txt
+bad-proxies.txt
+output/
+__pycache__/
+*.pyc
